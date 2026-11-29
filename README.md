@@ -6,6 +6,8 @@ out of the main repository's history.
 - `jam/bench-*.png`: benchmark charts drawn by `jam/docs/bench_plot.py` in the main repository
   (light and `-dark` variants).
 - `qxotic/plate-01.png`: an illustration plate referenced from the main README.
+- `qxotic/banner.png`: the Quixotic AI wordmark banner shown at the top of the organization profile
+  (`qxoticai/.github`).
 - `qxotic/parakeet-live-transcription.mp4`: the live speech-to-text view recorded with sound,
   referenced from `jinfer/jinfer-parakeet/README.md` (the speech is JFK's 1961 inaugural
   address, a US government work).
